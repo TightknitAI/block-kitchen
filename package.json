@@ -141,7 +141,8 @@
       "undici": "^7.29.0",
       "prosemirror-view": "^1.42.3",
       "prosemirror-model": "^1.25.12",
-      "fast-uri": "^3.1.9"
+      "fast-uri": "^3.1.9",
+      "ws@>=8.0.0 <8.23.0": ">=8.23.0 <9.0.0"
     },
     "//auditConfig": "GHSA-vfj7-8cjw-p6xm (braces <=3.0.3, high; stack-exhaustion DoS on deeply nested patterns) has no patched release. braces is a build-time-only transitive dependency (@tailwindcss/cli > @parcel/watcher > micromatch > braces), runs only on the repo's own glob patterns, and is not shipped to consumers. Drop the ignore once a fixed braces ships or @parcel/watcher stops depending on it.",
     "auditConfig": {
