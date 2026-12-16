@@ -138,7 +138,7 @@
     "//fast-uri": "Pin fast-uri ^3.1.9 to clear GHSA-w74x-v6f9-j3xg / CVE-2026-110306 and CVE-2026-110180, -110095, -110725 (percent-encoded scheme handling and related fixes in 3.1.9). It reaches the package through @tightknitai/slack-block-kit-validator > ajv, whose range still admits 3.1.8. Remove once ajv resolves a fixed fast-uri on its own.",
     "overrides": {
       "esbuild": ">=0.28.1",
-      "undici": "^7.29.0",
+      "undici": "^7.30.4",
       "prosemirror-view": "^1.42.3",
       "prosemirror-model": "^1.25.12",
       "fast-uri": "^3.1.9",
