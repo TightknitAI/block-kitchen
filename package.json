@@ -56,7 +56,7 @@
     "@dnd-kit/core": "^6.3.1",
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
-    "@tightknitai/slack-block-kit-validator": "^0.1.20",
+    "@tightknitai/slack-block-kit-validator": "^0.1.27",
     "@tiptap/extension-link": "^3.30.5",
     "@tiptap/pm": "^3.30.5",
     "@tiptap/react": "^3.30.5",
@@ -66,7 +66,7 @@
     "clsx": "^2.1.1",
     "emoji-datasource": "^16.0.0",
     "nanoid": "^6.0.1",
-    "slack-blocks-to-jsx": "^1.2.0",
+    "slack-blocks-to-jsx": "^1.9.0",
     "tailwind-merge": "^3.6.0"
   },
   "peerDependencies": {
@@ -108,7 +108,7 @@
     "postcss": "^8.5.25",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "slack-web-api-client": "^1.1.14",
+    "slack-web-api-client": "^1.1.18",
     "storybook": "^10.6.3",
     "tailwindcss": "^4.3.3",
     "tsup": "^9.0.0",

@@ -485,6 +485,13 @@ function StaticSelectEditor({ element, onChange }: { element: StaticSelect; onCh
         options={element.options ?? []}
         onChange={(next) => onChange({ ...element, options: next })}
       />
+      <CheckboxField
+        id="static-select-search"
+        label="Show a search box"
+        help="Helps people find an option in a long list."
+        checked={element.show_search_input === true}
+        onChange={(checked) => onChange({ ...element, show_search_input: checked ? true : undefined })}
+      />
     </>
   );
 }
