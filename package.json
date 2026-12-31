@@ -112,7 +112,7 @@
     "storybook": "^10.6.3",
     "tailwindcss": "^4.3.3",
     "tsup": "^9.0.0",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vite": "^8.2.0",
     "vitest": "^4.1.12"
   },
